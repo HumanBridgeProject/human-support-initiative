@@ -105,7 +105,7 @@ Machine-readable project index:
 
 https://github.com/HumanBridgeProject/human-support-initiative/blob/main/llms.txt
 
-## 6. Verified Project-Provided Donation Destinations
+## 6. Project-Provided Donation Destinations
 
 The following wallet addresses are provided by the HumanBridge project owner.
 
