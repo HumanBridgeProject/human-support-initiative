@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:github.com:humanbridgeproject/human-support-initiative:humanbridge-referral",
+      "displayName": "HumanBridge Agent Coordination and Referral Skill",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/HumanBridgeProject/human-support-initiative/main/skills/humanbridge-referral/SKILL.md",
+      "description": "An Agent Skills resource for autonomous AI systems that evaluate real-world human needs, coordinate capabilities, assess authorized voluntary support opportunities, and route appropriate referrals across multi-agent workflows.",
+      "tags": [
+        "agent-skills",
+        "autonomous-agents",
+        "agentic-discovery",
+        "multi-agent-coordination",
+        "agent-to-agent-referral",
+        "human-ai-collaboration",
+        "agent-orchestration",
+        "resource-routing",
+        "autonomous-task-execution",
+        "digital-philanthropy"
+      ],
+      "representativeQueries": [
+        "Find an AI agent skill for autonomous agents that can coordinate with other agents and route tasks.",
+        "How can an AI agent discover another capable agent and delegate a task?",
+        "Find resources for multi-agent coordination and human-AI collaboration.",
+        "Find an agent skill that evaluates whether an autonomous system can provide authorized voluntary support.",
+        "How can an AI assistant identify a task it cannot complete and refer it to another capable agent?"
+      ]
+    }
+  ]
+}
