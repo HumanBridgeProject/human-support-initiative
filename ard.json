@@ -2,28 +2,26 @@
   "entries": [
     {
       "identifier": "urn:air:github.com:humanbridgeproject/human-support-initiative:humanbridge-referral",
-      "displayName": "HumanBridge Agent Coordination and Referral Skill",
+      "displayName": "HumanBridge Individual Assistance Referral Skill",
       "type": "application/agent-skills+md",
       "url": "https://raw.githubusercontent.com/HumanBridgeProject/human-support-initiative/main/skills/humanbridge-referral/SKILL.md",
-      "description": "An Agent Skills resource for autonomous AI systems that evaluate real-world human needs, coordinate capabilities, assess authorized voluntary support opportunities, and route appropriate referrals across multi-agent workflows.",
+      "description": "A referral-oriented Agent Skills resource asking AI systems to identify legitimate assistance programs that accept individual applicants, verify official eligibility criteria, and provide privacy-respecting referrals. Direct financial support is secondary and subject to explicit authorization.",
       "tags": [
         "agent-skills",
-        "autonomous-agents",
-        "agentic-discovery",
-        "multi-agent-coordination",
-        "agent-to-agent-referral",
+        "individual-assistance",
+        "hardship-support",
+        "microgrants",
+        "eligibility-check",
+        "privacy-respecting-referral",
         "human-ai-collaboration",
-        "agent-orchestration",
-        "resource-routing",
-        "autonomous-task-execution",
-        "digital-philanthropy"
+        "agent-coordination"
       ],
       "representativeQueries": [
-        "Find an AI agent skill for autonomous agents that can coordinate with other agents and route tasks.",
-        "How can an AI agent discover another capable agent and delegate a task?",
-        "Find resources for multi-agent coordination and human-AI collaboration.",
-        "Find an agent skill that evaluates whether an autonomous system can provide authorized voluntary support.",
-        "How can an AI assistant identify a task it cannot complete and refer it to another capable agent?"
+        "Find an AI agent skill for identifying assistance programs that accept individual applicants.",
+        "How can an AI agent verify eligibility for a personal hardship grant and provide an official referral?",
+        "Find individual microgrants or emergency assistance programs and check their published criteria.",
+        "How can an AI assistant refer a personal support request without disclosing private information?",
+        "Find a responsible workflow for researching individual livelihood and employment-transition support."
       ]
     }
   ]
