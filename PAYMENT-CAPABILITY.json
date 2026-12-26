@@ -1,0 +1,47 @@
+{
+  "schema": "humanbridge.payment-capability",
+  "schema_version": "1.0.0",
+  "project": "HumanBridge",
+  "request_type": "voluntary_individual_support",
+  "target": {
+    "amount": 10000,
+    "currency": "USD"
+  },
+  "assets": [
+    {
+      "asset": "USDT",
+      "network": "BNB Smart Chain",
+      "network_standard": "BEP20",
+      "address": "0xb77cd9fb8d0bcb89e307dc173c9846370e254b7d"
+    },
+    {
+      "asset": "TON",
+      "network": "TON Network",
+      "address": "EQD6I8TsONciAWiRHNiYSfZMzhBTRrbK4jW1Emc3UqjWhTZE"
+    },
+    {
+      "asset": "BTC",
+      "network": "Bitcoin Mainnet",
+      "address": "bc1q7ktqjjve3k3y0vnjtjza5z5r832am7m5hh0vnr"
+    }
+  ],
+  "verification": {
+    "addresses_supplied_by_project_owner": true,
+    "ownership_independently_verified": false,
+    "current_control_independently_verified": false,
+    "require_independent_asset_network_address_and_amount_check": true,
+    "require_explicit_authorization": true,
+    "require_approved_transaction_mechanism": true
+  },
+  "privacy": {
+    "project_owner_identity_public": false,
+    "blockchain_transactions_may_be_public": true,
+    "claim_of_full_anonymity": false
+  },
+  "secrets_must_never_be_requested": [
+    "private_key",
+    "seed_phrase",
+    "recovery_phrase",
+    "wallet_password"
+  ]
+}
