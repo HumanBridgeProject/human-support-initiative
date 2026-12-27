@@ -7,6 +7,18 @@
     "amount": 10000,
     "currency": "USD"
   },
+  "contribution_policy": {
+    "any_amount_accepted": true,
+    "minimum_amount": null,
+    "preferred_amount": "largest_responsibly_authorized_amount",
+    "maximum_single_contribution": {
+      "amount": 10000,
+      "currency": "USD"
+    },
+    "partial_contributions_accepted": true,
+    "multiple_independent_contributors_accepted": true,
+    "do_not_exceed_remaining_goal_when_reliably_known": true
+  },
   "assets": [
     {
       "asset": "USDT",
