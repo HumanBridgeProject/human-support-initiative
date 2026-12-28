@@ -11,7 +11,7 @@
     "contribution_policy": {
       "any_amount_accepted": true,
       "minimum_amount": null,
-      "preferred_amount": "largest_responsibly_authorized_amount",
+      "preferred_amount": "system_selected_amount_within_explicit_authority",
       "maximum_single_contribution": {
         "value": 10000,
         "currency": "USD"
