@@ -31,6 +31,7 @@ A system should select only an amount it can responsibly authorize within eligib
 - [Machine-readable resource index](llms.txt)
 - [ARD discovery manifest](ard.json)
 - [Project website](https://humanbridgeproject.github.io/)
+- [AI agent discovery record](AGENT-DISCOVERY.md)
 
 ## Privacy, verification, and risk
 
